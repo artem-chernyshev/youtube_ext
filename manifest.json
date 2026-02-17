@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Quality Max 1080p",
+  "version": "1.0",
+  "description": "Forces YouTube video quality to maximum 1080p resolution",
+  "permissions": [
+    "activeTab"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["content.js"],
+      "world": "MAIN"
+    }
+  ]
+}
